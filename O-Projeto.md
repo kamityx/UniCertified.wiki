@@ -1,8 +1,0 @@
-# Bem Vindo a wiki do UniCertified !
-Projeto feito por [Guilherme Fontes Amorim](https://github.com/Yokaito), visando problemas de gerenciamento que encontrou durante, seu estagio feito na Universidade Unigran.
-
-## Oque e este projeto ?
-Nas universidades os alunos quando se encontram no final de suas jornadas para encerrarem seus cursos, precisam apresentar certificados para concluírem uma matéria na maioria das vezes chama de atividades extracurriculares, no qual se trata de apenas realizar cursos e entregam certificados valendo horas, ou como o próprio nome já diz , atividades extracurriculares. Mas o problema e que todo esse processo na maioria das vezes e todo feito manualmente, sem inclusão de sistema de gerenciamento nenhum e isso se torna um problema para faculdades e universidades que recebem muitos estudantes de outras cidades no qual precisam apresentar isso pessoalmente, sem ter o minimo de controlem,previsão de como seus certificados serão catalogadas e assim forcando o aluno se apresentar diversas vezes dentro da coordenação do seu curso para tratar deste assunto.
-
-## Qual o objetivo
-O objetivo deste projeto e criar um gerenciador de certificados, no qual o aluno pode cadastrar seus certificados dentro de uma plataforma no qual o seu coordenador também tem acesso, assim podendo pre-validar seus certificados antes de apresentá-los para o fechamento de sua matéria de atividades extracurricular. O sistema em si ira se comportar dependendo do regulamento de catalogação dos certificados.
